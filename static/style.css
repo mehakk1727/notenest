@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f6fc;
+    color: #252642;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #e8eaff, #f9eafa);
+}
+
+.auth-card {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(50, 50, 100, 0.12);
+}
+
+.brand {
+    color: #6656d9;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.auth-card h2 {
+    font-weight: 700;
+}
+
+.form-control, .form-select {
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #7666e8;
+    box-shadow: 0 0 0 3px rgba(118, 102, 232, 0.12);
+}
+
+.btn-primary {
+    background: #6858d9;
+    border-color: #6858d9;
+    padding: 11px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #5141bf;
+    border-color: #5141bf;
+}
+
+a {
+    color: #6858d9;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.dashboard-page {
+    min-height: 100vh;
+}
+
+.navbar {
+    min-height: 70px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.stat-card h6 {
+    color: #777;
+}
+
+.stat-card h2 {
+    color: #6858d9;
+    font-weight: 800;
+}
+
+.panel {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.panel h4 {
+    margin-bottom: 22px;
+    font-weight: 700;
+}
+
+.note-card {
+    height: 100%;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #eeeef5;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.note-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.note-card h5 {
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.note-content {
+    color: #626477;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 130px;
+    overflow-y: auto;
+}
+
+.category-tag {
+    background: #efedff;
+    color: #6858d9;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.edit-link {
+    color: #6858d9;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.empty-state {
+    background: white;
+    padding: 55px 20px;
+    text-align: center;
+    border-radius: 15px;
+    color: #777;
+}
+
+@media(max-width: 576px) {
+    .auth-card {
+        padding: 25px;
+    }
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .navbar {
+        padding: 12px !important;
+    }
+}
