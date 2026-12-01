@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notenest-green
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: notenest
+      version: green
+  template:
+    metadata:
+      labels:
+        app: notenest
+        version: green
+    spec:
+      containers:
+        - name: notenest
+          image: notenest:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000
